@@ -1,0 +1,167 @@
+.product-bosh {
+    width: 100%;
+    height: 900px;
+    box-sizing: border-box;
+}
+
+.product-logo {
+    width: 700px;
+    height: 700px;
+    margin-left: 700px;
+    margin-top: 330px;
+}
+
+.product-bolim {
+    width: 100%;
+    padding: 60px 80px;
+    background: #fff;
+    font-family: Arial, sans-serif;
+}
+.product-sarlavha {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 50px;
+    text-align: center;
+    color: #222;
+}
+
+.product-subtitle {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 60px 0 40px;
+    text-align: center;
+}
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    height: 370px;
+    margin-bottom: 70px;
+    box-sizing: border-box;
+}
+.product-card {
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.12);
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+.product-card-img {
+    width: 462px;
+    height: 200px;
+    margin-left: -30px;
+    object-fit: cover;
+}
+.product-card-info {
+    padding: 18px 20px;
+    text-align: left;
+}
+
+.product-location {
+
+
+    margin-bottom: 10px;
+
+}
+
+.product-detail {
+
+    height: 10px;
+    color: #555;
+    margin-bottom: 15px;
+    margin-top: -20px;
+    font-size: 13px;
+}
+.product-btn-box {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 15px;
+
+}
+
+.product-btn {
+    padding: 7px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    background: #111;
+    color: white;
+}
+
+.product-btn:hover {
+    opacity: 0.8;
+}
+
+.reset-btn {
+    background: crimson;
+}
+.product-price {
+    font-size: 17px;
+    font-weight: bold;
+    color: #000;
+}
+
+.product-btnreset-btn {
+    height: 35px;
+    width: 100px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.psfdsdsszxhsxbshx {
+    height: 35px;
+    width: 100px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.fdfdffssd {
+    height: 35px;
+    width: 100px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.bosilka {
+    height: 35px;
+    width: 100px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.non {
+    height: 35px;
+    width: 100px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.sdssdjdsds {
+    height: 35px;
+    width: 100px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+.yonm{
+    width: 58px;
+    height: 58px;
+}
+.naan{
+    display: flex;
+    gap: 20px;
+    margin-top: 60px;
+    margin-left: 680px;
+}
